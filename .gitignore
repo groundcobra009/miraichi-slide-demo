@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Claude Code local settings (per-user permission overrides)
+.claude/settings.local.json
+
+# Generated outputs (keep sample-deck, exclude meeting decks)
+output/*.pptx
+!output/sample-deck.pptx
+
+# Working deck plans (keep sample, exclude per-session plans)
+.cache/deck_plan.json

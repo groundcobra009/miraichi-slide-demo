@@ -1,0 +1,2241 @@
+{
+  "reference_path": "./templates/template-monotone.pptx",
+  "slide_width_in": 10.0,
+  "slide_height_in": 5.625,
+  "footer_line_y": 5.1,
+  "page_number_pos": [
+    9.0,
+    5.15,
+    0.6,
+    0.35
+  ],
+  "fonts": {
+    "primary": "Meiryo"
+  },
+  "size_policy_note": "Body 18-22pt, headers 28pt, titles 40-60pt. NOT a flat 24pt — see SIZE_POLICY in scripts/build_pptx.py.",
+  "size_rules": {
+    "body_default_pt": 20,
+    "body_min_pt": 18,
+    "body_long_line_pt": 18,
+    "title_pt": 28,
+    "lead_pt": 22,
+    "section_huge_pt": 60,
+    "section_title_pt": 32,
+    "kpi_value_pt": 36,
+    "kpi_label_pt": 20,
+    "kpi_sub_pt": 14,
+    "flow_body_pt": 14,
+    "cover_title_pt": 40,
+    "page_number_pt": 10,
+    "footer_pt": 10
+  },
+  "palette": {
+    "text_primary": "#333333",
+    "text_secondary": "#666666",
+    "text_muted": "#808080",
+    "text_inverse": "#FFFFFF",
+    "bg_white": "#FFFFFF",
+    "bg_band": "#F5F5F5",
+    "fill_dark": "#333333",
+    "fill_darker": "#1A1A1A",
+    "fill_chip": "#666666",
+    "fill_divider": "#BFBFBF",
+    "fill_card": "#E0E0E0",
+    "fill_gray": "#CCCCCC"
+  },
+  "archetypes_count": 14,
+  "templates": [
+    {
+      "template_id": 1,
+      "archetype": "title_cover",
+      "label_ja": "表紙 / カバー",
+      "layout_name": "DEFAULT",
+      "placeholders": [
+        {
+          "name": "Shape 0",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.0,
+          "y": 0.0,
+          "cx": 10.0,
+          "cy": 5.63,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 1",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.8,
+          "y": 0.8,
+          "cx": 8.4,
+          "cy": 2.4,
+          "has_text": true,
+          "text_sample": "けいたろう式スライドテンプレート"
+        },
+        {
+          "name": "Shape 2",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.8,
+          "y": 3.3,
+          "cx": 8.4,
+          "cy": 0.04,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 3",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.8,
+          "y": 3.5,
+          "cx": 8.4,
+          "cy": 0.5,
+          "has_text": true,
+          "text_sample": "monotone パレット — 23レイアウトのリファレンス"
+        },
+        {
+          "name": "Text 4",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.8,
+          "y": 4.0,
+          "cx": 8.4,
+          "cy": 0.45,
+          "has_text": true,
+          "text_sample": "中島敬太郎"
+        },
+        {
+          "name": "Shape 5",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.0,
+          "y": 4.93,
+          "cx": 10.0,
+          "cy": 0.7,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Shape 6",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.0,
+          "y": 4.78,
+          "cx": 10.0,
+          "cy": 0.2,
+          "has_text": true,
+          "text_sample": ""
+        }
+      ]
+    },
+    {
+      "template_id": 2,
+      "archetype": "summary_3points",
+      "label_ja": "サマリー(3項目)",
+      "layout_name": "DEFAULT",
+      "placeholders": [
+        {
+          "name": "Text 0",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.1,
+          "cx": 9.0,
+          "cy": 0.55,
+          "has_text": true,
+          "text_sample": "サマリー"
+        },
+        {
+          "name": "Shape 1",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.67,
+          "cx": 9.0,
+          "cy": 0.03,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Shape 2",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 1.0,
+          "cx": 9.0,
+          "cy": 0.85,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 3",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.75,
+          "y": 1.0,
+          "cx": 8.5,
+          "cy": 0.85,
+          "has_text": true,
+          "text_sample": "1スライド1メッセージ・本文24pt・聴衆視点で短く強く"
+        },
+        {
+          "name": "Shape 4",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 2.2,
+          "cx": 0.5,
+          "cy": 0.5,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 5",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 2.2,
+          "cx": 0.5,
+          "cy": 0.5,
+          "has_text": true,
+          "text_sample": "1"
+        },
+        {
+          "name": "Shape 6",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 1.15,
+          "y": 2.2,
+          "cx": 8.35,
+          "cy": 0.5,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 7",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 1.35,
+          "y": 2.2,
+          "cx": 7.95,
+          "cy": 0.5,
+          "has_text": true,
+          "text_sample": "聴衆が画面越しに読める文字サイズを強制する"
+        },
+        {
+          "name": "Shape 8",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 2.9,
+          "cx": 0.5,
+          "cy": 0.5,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 9",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 2.9,
+          "cx": 0.5,
+          "cy": 0.5,
+          "has_text": true,
+          "text_sample": "2"
+        },
+        {
+          "name": "Shape 10",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 1.15,
+          "y": 2.9,
+          "cx": 8.35,
+          "cy": 0.5,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 11",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 1.35,
+          "y": 2.9,
+          "cx": 7.95,
+          "cy": 0.5,
+          "has_text": true,
+          "text_sample": "レイアウト崩れを座標規約で防ぐ"
+        },
+        {
+          "name": "Shape 12",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 3.6,
+          "cx": 0.5,
+          "cy": 0.5,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 13",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 3.6,
+          "cx": 0.5,
+          "cy": 0.5,
+          "has_text": true,
+          "text_sample": "3"
+        },
+        {
+          "name": "Shape 14",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 1.15,
+          "y": 3.6,
+          "cx": 8.35,
+          "cy": 0.5,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 15",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 1.35,
+          "y": 3.6,
+          "cx": 7.95,
+          "cy": 0.5,
+          "has_text": true,
+          "text_sample": "23パターンに絞ってLLMの選択を簡素化する"
+        },
+        {
+          "name": "Shape 16",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 5.1,
+          "cx": 9.0,
+          "cy": 0.015,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 17",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 9.0,
+          "y": 5.15,
+          "cx": 0.6,
+          "cy": 0.35,
+          "has_text": true,
+          "text_sample": "2"
+        }
+      ]
+    },
+    {
+      "template_id": 3,
+      "archetype": "toc_4items",
+      "label_ja": "目次(最大6項目)",
+      "layout_name": "DEFAULT",
+      "placeholders": [
+        {
+          "name": "Text 0",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.1,
+          "cx": 9.0,
+          "cy": 0.55,
+          "has_text": true,
+          "text_sample": "目次"
+        },
+        {
+          "name": "Shape 1",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.67,
+          "cx": 9.0,
+          "cy": 0.03,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Shape 2",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 1.1,
+          "cx": 0.65,
+          "cy": 0.65,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 3",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 1.1,
+          "cx": 0.65,
+          "cy": 0.65,
+          "has_text": true,
+          "text_sample": "1"
+        },
+        {
+          "name": "Shape 4",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 1.35,
+          "y": 1.1,
+          "cx": 8.15,
+          "cy": 0.65,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Shape 5",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 1.35,
+          "y": 1.1,
+          "cx": 0.06,
+          "cy": 0.65,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 6",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 1.65,
+          "y": 1.1,
+          "cx": 7.65,
+          "cy": 0.65,
+          "has_text": true,
+          "text_sample": "セクション1: デザイン原則"
+        },
+        {
+          "name": "Shape 7",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 1.9,
+          "cx": 0.65,
+          "cy": 0.65,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 8",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 1.9,
+          "cx": 0.65,
+          "cy": 0.65,
+          "has_text": true,
+          "text_sample": "2"
+        },
+        {
+          "name": "Shape 9",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 1.35,
+          "y": 1.9,
+          "cx": 8.15,
+          "cy": 0.65,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Shape 10",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 1.35,
+          "y": 1.9,
+          "cx": 0.06,
+          "cy": 0.65,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 11",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 1.65,
+          "y": 1.9,
+          "cx": 7.65,
+          "cy": 0.65,
+          "has_text": true,
+          "text_sample": "セクション2: 23レイアウトの使い分け"
+        },
+        {
+          "name": "Shape 12",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 2.7,
+          "cx": 0.65,
+          "cy": 0.65,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 13",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 2.7,
+          "cx": 0.65,
+          "cy": 0.65,
+          "has_text": true,
+          "text_sample": "3"
+        },
+        {
+          "name": "Shape 14",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 1.35,
+          "y": 2.7,
+          "cx": 8.15,
+          "cy": 0.65,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Shape 15",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 1.35,
+          "y": 2.7,
+          "cx": 0.06,
+          "cy": 0.65,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 16",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 1.65,
+          "y": 2.7,
+          "cx": 7.65,
+          "cy": 0.65,
+          "has_text": true,
+          "text_sample": "セクション3: 文字サイズと座標規約"
+        },
+        {
+          "name": "Shape 17",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 3.5,
+          "cx": 0.65,
+          "cy": 0.65,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 18",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 3.5,
+          "cx": 0.65,
+          "cy": 0.65,
+          "has_text": true,
+          "text_sample": "4"
+        },
+        {
+          "name": "Shape 19",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 1.35,
+          "y": 3.5,
+          "cx": 8.15,
+          "cy": 0.65,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Shape 20",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 1.35,
+          "y": 3.5,
+          "cx": 0.06,
+          "cy": 0.65,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 21",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 1.65,
+          "y": 3.5,
+          "cx": 7.65,
+          "cy": 0.65,
+          "has_text": true,
+          "text_sample": "セクション4: 移植時のチェックリスト"
+        },
+        {
+          "name": "Shape 22",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 5.1,
+          "cx": 9.0,
+          "cy": 0.015,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 23",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 9.0,
+          "y": 5.15,
+          "cx": 0.6,
+          "cy": 0.35,
+          "has_text": true,
+          "text_sample": "3"
+        }
+      ]
+    },
+    {
+      "template_id": 4,
+      "archetype": "section_divider",
+      "label_ja": "セクション扉(大番号 + タイトル)",
+      "layout_name": "DEFAULT",
+      "placeholders": [
+        {
+          "name": "Shape 0",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.0,
+          "y": 0.0,
+          "cx": 10.0,
+          "cy": 5.63,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Shape 1",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.0,
+          "y": 0.0,
+          "cx": 10.0,
+          "cy": 0.12,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 2",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.7,
+          "y": 1.0,
+          "cx": 3.0,
+          "cy": 1.6,
+          "has_text": true,
+          "text_sample": "01"
+        },
+        {
+          "name": "Shape 3",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.7,
+          "y": 2.75,
+          "cx": 2.5,
+          "cy": 0.05,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 4",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.7,
+          "y": 3.05,
+          "cx": 8.6,
+          "cy": 1.8,
+          "has_text": true,
+          "text_sample": "デザイン原則"
+        }
+      ]
+    },
+    {
+      "template_id": 5,
+      "archetype": "message_body",
+      "label_ja": "1メッセージ + 本文段落",
+      "layout_name": "DEFAULT",
+      "placeholders": [
+        {
+          "name": "Text 0",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.1,
+          "cx": 9.0,
+          "cy": 0.75,
+          "has_text": true,
+          "text_sample": "なぜ24ptを最低ラインにするのか"
+        },
+        {
+          "name": "Shape 1",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.87,
+          "cx": 9.0,
+          "cy": 0.03,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Shape 2",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.98,
+          "cx": 9.0,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Shape 3",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.98,
+          "cx": 0.06,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 4",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.75,
+          "y": 0.98,
+          "cx": 8.55,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": "聴衆が画面越しでも読めるサイズを確保"
+        },
+        {
+          "name": "Shape 5",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 5.1,
+          "cx": 9.0,
+          "cy": 0.015,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 6",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 9.0,
+          "y": 5.15,
+          "cx": 0.6,
+          "cy": 0.35,
+          "has_text": true,
+          "text_sample": "4"
+        },
+        {
+          "name": "Text 7",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 1.7,
+          "cx": 9.0,
+          "cy": 3.4,
+          "has_text": true,
+          "text_sample": "Zoom/YouTube Live越しの視聴環境では、スマホ画面・遠い座席でもストレスなく読めるサイズが必要。\n書籍編集の経験から24ptを閾値として採用。18"
+        }
+      ]
+    },
+    {
+      "template_id": 6,
+      "archetype": "rule_grid_4",
+      "label_ja": "原則グリッド(4行 chip+label+desc)",
+      "layout_name": "DEFAULT",
+      "placeholders": [
+        {
+          "name": "Text 0",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.1,
+          "cx": 9.0,
+          "cy": 0.75,
+          "has_text": true,
+          "text_sample": "デザインの4原則"
+        },
+        {
+          "name": "Shape 1",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.87,
+          "cx": 9.0,
+          "cy": 0.03,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Shape 2",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.98,
+          "cx": 9.0,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Shape 3",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.98,
+          "cx": 0.06,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 4",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.75,
+          "y": 0.98,
+          "cx": 8.55,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": "詰め込まず・短く・具体的に"
+        },
+        {
+          "name": "Shape 5",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 5.1,
+          "cx": 9.0,
+          "cy": 0.015,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 6",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 9.0,
+          "y": 5.15,
+          "cx": 0.6,
+          "cy": 0.35,
+          "has_text": true,
+          "text_sample": "5"
+        },
+        {
+          "name": "Shape 7",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 1.83,
+          "cx": 0.5,
+          "cy": 0.5,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 8",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 1.83,
+          "cx": 0.5,
+          "cy": 0.5,
+          "has_text": true,
+          "text_sample": "1"
+        },
+        {
+          "name": "Shape 9",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 1.2,
+          "y": 1.7,
+          "cx": 8.3,
+          "cy": 0.76,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 10",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 1.4,
+          "y": 1.7,
+          "cx": 3.8,
+          "cy": 0.76,
+          "has_text": true,
+          "text_sample": "1スライド1メッセージ"
+        },
+        {
+          "name": "Text 11",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 5.1,
+          "y": 1.7,
+          "cx": 4.4,
+          "cy": 0.76,
+          "has_text": true,
+          "text_sample": "情報を詰め込まない"
+        },
+        {
+          "name": "Shape 12",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 2.71,
+          "cx": 0.5,
+          "cy": 0.5,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 13",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 2.71,
+          "cx": 0.5,
+          "cy": 0.5,
+          "has_text": true,
+          "text_sample": "2"
+        },
+        {
+          "name": "Shape 14",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 1.2,
+          "y": 2.58,
+          "cx": 8.3,
+          "cy": 0.76,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 15",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 1.4,
+          "y": 2.58,
+          "cx": 3.8,
+          "cy": 0.76,
+          "has_text": true,
+          "text_sample": "ビジュアル重視"
+        },
+        {
+          "name": "Text 16",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 5.1,
+          "y": 2.58,
+          "cx": 4.4,
+          "cy": 0.76,
+          "has_text": true,
+          "text_sample": "図解・スクショで伝える"
+        },
+        {
+          "name": "Shape 17",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 3.59,
+          "cx": 0.5,
+          "cy": 0.5,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 18",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 3.59,
+          "cx": 0.5,
+          "cy": 0.5,
+          "has_text": true,
+          "text_sample": "3"
+        },
+        {
+          "name": "Shape 19",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 1.2,
+          "y": 3.46,
+          "cx": 8.3,
+          "cy": 0.76,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 20",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 1.4,
+          "y": 3.46,
+          "cx": 3.8,
+          "cy": 0.76,
+          "has_text": true,
+          "text_sample": "体験ベース"
+        },
+        {
+          "name": "Text 21",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 5.1,
+          "y": 3.46,
+          "cx": 4.4,
+          "cy": 0.76,
+          "has_text": true,
+          "text_sample": "やってみた結果を中心に"
+        },
+        {
+          "name": "Shape 22",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 4.47,
+          "cx": 0.5,
+          "cy": 0.5,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 23",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 4.47,
+          "cx": 0.5,
+          "cy": 0.5,
+          "has_text": true,
+          "text_sample": "4"
+        },
+        {
+          "name": "Shape 24",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 1.2,
+          "y": 4.34,
+          "cx": 8.3,
+          "cy": 0.76,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 25",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 1.4,
+          "y": 4.34,
+          "cx": 3.8,
+          "cy": 0.76,
+          "has_text": true,
+          "text_sample": "デモを入れる"
+        },
+        {
+          "name": "Text 26",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 5.1,
+          "y": 4.34,
+          "cx": 4.4,
+          "cy": 0.76,
+          "has_text": true,
+          "text_sample": "実際の操作を見せる"
+        }
+      ]
+    },
+    {
+      "template_id": 7,
+      "archetype": "section_divider",
+      "label_ja": "セクション扉(大番号 + タイトル)",
+      "layout_name": "DEFAULT",
+      "placeholders": [
+        {
+          "name": "Shape 0",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.0,
+          "y": 0.0,
+          "cx": 10.0,
+          "cy": 5.63,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Shape 1",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.0,
+          "y": 0.0,
+          "cx": 10.0,
+          "cy": 0.12,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 2",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.7,
+          "y": 1.0,
+          "cx": 3.0,
+          "cy": 1.6,
+          "has_text": true,
+          "text_sample": "02"
+        },
+        {
+          "name": "Shape 3",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.7,
+          "y": 2.75,
+          "cx": 2.5,
+          "cy": 0.05,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 4",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.7,
+          "y": 3.05,
+          "cx": 8.6,
+          "cy": 1.8,
+          "has_text": true,
+          "text_sample": "23レイアウトの使い分け"
+        }
+      ]
+    },
+    {
+      "template_id": 8,
+      "archetype": "compare_2col",
+      "label_ja": "2カラム比較",
+      "layout_name": "DEFAULT",
+      "placeholders": [
+        {
+          "name": "Text 0",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.1,
+          "cx": 9.0,
+          "cy": 0.75,
+          "has_text": true,
+          "text_sample": "2カラム比較レイアウト"
+        },
+        {
+          "name": "Shape 1",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.87,
+          "cx": 9.0,
+          "cy": 0.03,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Shape 2",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.98,
+          "cx": 9.0,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Shape 3",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.98,
+          "cx": 0.06,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 4",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.75,
+          "y": 0.98,
+          "cx": 8.55,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": "並列の選択肢を見せたいとき"
+        },
+        {
+          "name": "Shape 5",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 5.1,
+          "cx": 9.0,
+          "cy": 0.015,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 6",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 9.0,
+          "y": 5.15,
+          "cx": 0.6,
+          "cy": 0.35,
+          "has_text": true,
+          "text_sample": "7"
+        },
+        {
+          "name": "Shape 7",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 1.4,
+          "cx": 4.25,
+          "cy": 0.5,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 8",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 1.4,
+          "cx": 4.25,
+          "cy": 0.5,
+          "has_text": true,
+          "text_sample": "addBodySlide"
+        },
+        {
+          "name": "Shape 9",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 1.9,
+          "cx": 4.25,
+          "cy": 2.7,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 10",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.7,
+          "y": 2.0,
+          "cx": 3.85,
+          "cy": 2.5,
+          "has_text": true,
+          "text_sample": "・連続した文章向け\n・段落構成可能\n・本文中心のスライド"
+        },
+        {
+          "name": "Shape 11",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 5.25,
+          "y": 1.4,
+          "cx": 4.25,
+          "cy": 0.5,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 12",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 5.25,
+          "y": 1.4,
+          "cx": 4.25,
+          "cy": 0.5,
+          "has_text": true,
+          "text_sample": "addEnumerationSlide"
+        },
+        {
+          "name": "Shape 13",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 5.25,
+          "y": 1.9,
+          "cx": 4.25,
+          "cy": 2.7,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 14",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 5.45,
+          "y": 2.0,
+          "cx": 3.85,
+          "cy": 2.5,
+          "has_text": true,
+          "text_sample": "・項目を並べたいとき\n・番号付きカード形式\n・5項目までが目安"
+        }
+      ]
+    },
+    {
+      "template_id": 9,
+      "archetype": "kpi_3stats",
+      "label_ja": "3つのKPIカード",
+      "layout_name": "DEFAULT",
+      "placeholders": [
+        {
+          "name": "Text 0",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.1,
+          "cx": 9.0,
+          "cy": 0.75,
+          "has_text": true,
+          "text_sample": "実績データ"
+        },
+        {
+          "name": "Shape 1",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.87,
+          "cx": 9.0,
+          "cy": 0.03,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Shape 2",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.98,
+          "cx": 9.0,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Shape 3",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.98,
+          "cx": 0.06,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 4",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.75,
+          "y": 0.98,
+          "cx": 8.55,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": "数値は具体性のシンボル"
+        },
+        {
+          "name": "Shape 5",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 5.1,
+          "cx": 9.0,
+          "cy": 0.015,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 6",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 9.0,
+          "y": 5.15,
+          "cx": 0.6,
+          "cy": 0.35,
+          "has_text": true,
+          "text_sample": "8"
+        },
+        {
+          "name": "Shape 7",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 1.6,
+          "cx": 2.8,
+          "cy": 3.0,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Shape 8",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 1.6,
+          "cx": 2.8,
+          "cy": 0.06,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 9",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 1.9,
+          "cx": 2.8,
+          "cy": 1.0,
+          "has_text": true,
+          "text_sample": "23"
+        },
+        {
+          "name": "Text 10",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 2.9,
+          "cx": 2.8,
+          "cy": 0.5,
+          "has_text": true,
+          "text_sample": "レイアウトパターン"
+        },
+        {
+          "name": "Text 11",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.6,
+          "y": 3.45,
+          "cx": 2.6,
+          "cy": 0.75,
+          "has_text": true,
+          "text_sample": "全シナリオを網羅"
+        },
+        {
+          "name": "Shape 12",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 3.6,
+          "y": 1.6,
+          "cx": 2.8,
+          "cy": 3.0,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Shape 13",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 3.6,
+          "y": 1.6,
+          "cx": 2.8,
+          "cy": 0.06,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 14",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 3.6,
+          "y": 1.9,
+          "cx": 2.8,
+          "cy": 1.0,
+          "has_text": true,
+          "text_sample": "24pt"
+        },
+        {
+          "name": "Text 15",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 3.6,
+          "y": 2.9,
+          "cx": 2.8,
+          "cy": 0.5,
+          "has_text": true,
+          "text_sample": "本文最低サイズ"
+        },
+        {
+          "name": "Text 16",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 3.7,
+          "y": 3.45,
+          "cx": 2.6,
+          "cy": 0.75,
+          "has_text": true,
+          "text_sample": "聴衆が読める閾値"
+        },
+        {
+          "name": "Shape 17",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 6.7,
+          "y": 1.6,
+          "cx": 2.8,
+          "cy": 3.0,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Shape 18",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 6.7,
+          "y": 1.6,
+          "cx": 2.8,
+          "cy": 0.06,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 19",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 6.7,
+          "y": 1.9,
+          "cx": 2.8,
+          "cy": 1.0,
+          "has_text": true,
+          "text_sample": "5.10in"
+        },
+        {
+          "name": "Text 20",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 6.7,
+          "y": 2.9,
+          "cx": 2.8,
+          "cy": 0.5,
+          "has_text": true,
+          "text_sample": "フッターライン"
+        },
+        {
+          "name": "Text 21",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 6.8,
+          "y": 3.45,
+          "cx": 2.6,
+          "cy": 0.75,
+          "has_text": true,
+          "text_sample": "絶対超えない境界"
+        }
+      ]
+    },
+    {
+      "template_id": 10,
+      "archetype": "before_after",
+      "label_ja": "Before/After",
+      "layout_name": "DEFAULT",
+      "placeholders": [
+        {
+          "name": "Text 0",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.1,
+          "cx": 9.0,
+          "cy": 0.75,
+          "has_text": true,
+          "text_sample": "Before / After"
+        },
+        {
+          "name": "Shape 1",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.87,
+          "cx": 9.0,
+          "cy": 0.03,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Shape 2",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.98,
+          "cx": 9.0,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Shape 3",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.98,
+          "cx": 0.06,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 4",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.75,
+          "y": 0.98,
+          "cx": 8.55,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": "ルール導入前後の改善"
+        },
+        {
+          "name": "Shape 5",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 5.1,
+          "cx": 9.0,
+          "cy": 0.015,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 6",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 9.0,
+          "y": 5.15,
+          "cx": 0.6,
+          "cy": 0.35,
+          "has_text": true,
+          "text_sample": "9"
+        },
+        {
+          "name": "Shape 7",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 1.7,
+          "cx": 4.25,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 8",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 1.7,
+          "cx": 4.25,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": "Before"
+        },
+        {
+          "name": "Shape 9",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 2.3,
+          "cx": 4.25,
+          "cy": 2.8,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 10",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.7,
+          "y": 2.45,
+          "cx": 3.85,
+          "cy": 2.5,
+          "has_text": true,
+          "text_sample": "・毎回スタイルが違う\n・2行折り返し頻発\n・座標がズレる"
+        },
+        {
+          "name": "Text 11",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 4.65,
+          "y": 1.7,
+          "cx": 0.7,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": "⇒"
+        },
+        {
+          "name": "Shape 12",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 5.25,
+          "y": 1.7,
+          "cx": 4.25,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 13",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 5.25,
+          "y": 1.7,
+          "cx": 4.25,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": "After"
+        },
+        {
+          "name": "Shape 14",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 5.25,
+          "y": 2.3,
+          "cx": 4.25,
+          "cy": 2.8,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 15",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 5.45,
+          "y": 2.45,
+          "cx": 3.85,
+          "cy": 2.5,
+          "has_text": true,
+          "text_sample": "・全スライド統一\n・1行収納を保証\n・Y≦5.10を遵守"
+        }
+      ]
+    },
+    {
+      "template_id": 11,
+      "archetype": "flow_4steps",
+      "label_ja": "4ステップフロー",
+      "layout_name": "DEFAULT",
+      "placeholders": [
+        {
+          "name": "Text 0",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.1,
+          "cx": 9.0,
+          "cy": 0.75,
+          "has_text": true,
+          "text_sample": "実行フロー"
+        },
+        {
+          "name": "Shape 1",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.87,
+          "cx": 9.0,
+          "cy": 0.03,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Shape 2",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.98,
+          "cx": 9.0,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Shape 3",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.98,
+          "cx": 0.06,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 4",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.75,
+          "y": 0.98,
+          "cx": 8.55,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": "ヒアリング→構成→生成→検証"
+        },
+        {
+          "name": "Shape 5",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 5.1,
+          "cx": 9.0,
+          "cy": 0.015,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 6",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 9.0,
+          "y": 5.15,
+          "cx": 0.6,
+          "cy": 0.35,
+          "has_text": true,
+          "text_sample": "10"
+        },
+        {
+          "name": "Shape 7",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 1.5,
+          "cx": 1.875,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 8",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 1.5,
+          "cx": 1.875,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": "ヒアリング"
+        },
+        {
+          "name": "Text 9",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 2.475,
+          "y": 1.5,
+          "cx": 0.3,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": "▶"
+        },
+        {
+          "name": "Shape 10",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 2.3,
+          "cx": 1.875,
+          "cy": 2.3,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Shape 11",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 2.3,
+          "cx": 1.875,
+          "cy": 0.04,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 12",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.58,
+          "y": 2.42,
+          "cx": 1.715,
+          "cy": 2.08,
+          "has_text": true,
+          "text_sample": "5項目を確認"
+        },
+        {
+          "name": "Shape 13",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 2.875,
+          "y": 1.5,
+          "cx": 1.875,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 14",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 2.875,
+          "y": 1.5,
+          "cx": 1.875,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": "構成案"
+        },
+        {
+          "name": "Text 15",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 4.85,
+          "y": 1.5,
+          "cx": 0.3,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": "▶"
+        },
+        {
+          "name": "Shape 16",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 2.875,
+          "y": 2.3,
+          "cx": 1.875,
+          "cy": 2.3,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Shape 17",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 2.875,
+          "y": 2.3,
+          "cx": 1.875,
+          "cy": 0.04,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 18",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 2.955,
+          "y": 2.42,
+          "cx": 1.715,
+          "cy": 2.08,
+          "has_text": true,
+          "text_sample": "outline.md"
+        },
+        {
+          "name": "Shape 19",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 5.25,
+          "y": 1.5,
+          "cx": 1.875,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 20",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 5.25,
+          "y": 1.5,
+          "cx": 1.875,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": "生成"
+        },
+        {
+          "name": "Text 21",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 7.225,
+          "y": 1.5,
+          "cx": 0.3,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": "▶"
+        },
+        {
+          "name": "Shape 22",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 5.25,
+          "y": 2.3,
+          "cx": 1.875,
+          "cy": 2.3,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Shape 23",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 5.25,
+          "y": 2.3,
+          "cx": 1.875,
+          "cy": 0.04,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 24",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 5.33,
+          "y": 2.42,
+          "cx": 1.715,
+          "cy": 2.08,
+          "has_text": true,
+          "text_sample": "generate.js"
+        },
+        {
+          "name": "Shape 25",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 7.625,
+          "y": 1.5,
+          "cx": 1.875,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 26",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 7.625,
+          "y": 1.5,
+          "cx": 1.875,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": "検証"
+        },
+        {
+          "name": "Shape 27",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 7.625,
+          "y": 2.3,
+          "cx": 1.875,
+          "cy": 2.3,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Shape 28",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 7.625,
+          "y": 2.3,
+          "cx": 1.875,
+          "cy": 0.04,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 29",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 7.705,
+          "y": 2.42,
+          "cx": 1.715,
+          "cy": 2.08,
+          "has_text": true,
+          "text_sample": "崩れチェック"
+        }
+      ]
+    },
+    {
+      "template_id": 12,
+      "archetype": "table_layout",
+      "label_ja": "テーブル",
+      "layout_name": "DEFAULT",
+      "placeholders": [
+        {
+          "name": "Text 0",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.1,
+          "cx": 9.0,
+          "cy": 0.75,
+          "has_text": true,
+          "text_sample": "文字サイズ規約"
+        },
+        {
+          "name": "Shape 1",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.87,
+          "cx": 9.0,
+          "cy": 0.03,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Shape 2",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.98,
+          "cx": 9.0,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Shape 3",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.98,
+          "cx": 0.06,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 4",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.75,
+          "y": 0.98,
+          "cx": 8.55,
+          "cy": 0.6,
+          "has_text": true,
+          "text_sample": "本文24pt・最低18pt"
+        },
+        {
+          "name": "Shape 5",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 5.1,
+          "cx": 9.0,
+          "cy": 0.015,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 6",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 9.0,
+          "y": 5.15,
+          "cx": 0.6,
+          "cy": 0.35,
+          "has_text": true,
+          "text_sample": "11"
+        },
+        {
+          "name": "Table 0",
+          "kind": "TABLE (19)",
+          "x": 0.5,
+          "y": 1.4,
+          "cx": 9.0,
+          "cy": 1.0,
+          "has_text": false,
+          "text_sample": null
+        }
+      ]
+    },
+    {
+      "template_id": 13,
+      "archetype": "quote_centered",
+      "label_ja": "大きな問いかけ/引用",
+      "layout_name": "DEFAULT",
+      "placeholders": [
+        {
+          "name": "Shape 0",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.0,
+          "y": 0.0,
+          "cx": 10.0,
+          "cy": 5.63,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Shape 1",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.0,
+          "y": 0.0,
+          "cx": 0.12,
+          "cy": 5.63,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 2",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.5,
+          "cx": 9.0,
+          "cy": 3.8,
+          "has_text": true,
+          "text_sample": "今、何分話した？"
+        },
+        {
+          "name": "Text 3",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 4.3,
+          "cx": 9.0,
+          "cy": 0.8,
+          "has_text": true,
+          "text_sample": "(参加型スライド専用レイアウト)"
+        }
+      ]
+    },
+    {
+      "template_id": 14,
+      "archetype": "closing_3next",
+      "label_ja": "まとめ + 次ステップ(3項目)",
+      "layout_name": "DEFAULT",
+      "placeholders": [
+        {
+          "name": "Text 0",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.1,
+          "cx": 9.0,
+          "cy": 0.55,
+          "has_text": true,
+          "text_sample": "まとめ"
+        },
+        {
+          "name": "Shape 1",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 0.67,
+          "cx": 9.0,
+          "cy": 0.03,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Shape 2",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 1.0,
+          "cx": 9.0,
+          "cy": 0.85,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 3",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.75,
+          "y": 1.0,
+          "cx": 8.5,
+          "cy": 0.85,
+          "has_text": true,
+          "text_sample": "monotone パレットでも23パターン全てが使える"
+        },
+        {
+          "name": "Text 4",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 2.2,
+          "cx": 9.0,
+          "cy": 0.45,
+          "has_text": true,
+          "text_sample": "今後の方針"
+        },
+        {
+          "name": "Shape 5",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 2.75,
+          "cx": 0.4,
+          "cy": 0.42,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 6",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 2.75,
+          "cx": 0.4,
+          "cy": 0.42,
+          "has_text": true,
+          "text_sample": "1"
+        },
+        {
+          "name": "Shape 7",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 1.05,
+          "y": 2.75,
+          "cx": 8.45,
+          "cy": 0.42,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 8",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 1.25,
+          "y": 2.75,
+          "cx": 8.05,
+          "cy": 0.42,
+          "has_text": true,
+          "text_sample": "プロジェクトに scripts/ をコピー"
+        },
+        {
+          "name": "Shape 9",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 3.3,
+          "cx": 0.4,
+          "cy": 0.42,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 10",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 3.3,
+          "cx": 0.4,
+          "cy": 0.42,
+          "has_text": true,
+          "text_sample": "2"
+        },
+        {
+          "name": "Shape 11",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 1.05,
+          "y": 3.3,
+          "cx": 8.45,
+          "cy": 0.42,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 12",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 1.25,
+          "y": 3.3,
+          "cx": 8.05,
+          "cy": 0.42,
+          "has_text": true,
+          "text_sample": "generate.js で createTemplate(\"monotone\") を呼ぶ"
+        },
+        {
+          "name": "Shape 13",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 3.85,
+          "cx": 0.4,
+          "cy": 0.42,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 14",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 3.85,
+          "cx": 0.4,
+          "cy": 0.42,
+          "has_text": true,
+          "text_sample": "3"
+        },
+        {
+          "name": "Shape 15",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 1.05,
+          "y": 3.85,
+          "cx": 8.45,
+          "cy": 0.42,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 16",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 1.25,
+          "y": 3.85,
+          "cx": 8.05,
+          "cy": 0.42,
+          "has_text": true,
+          "text_sample": "23パターンから必要なものを組み合わせる"
+        },
+        {
+          "name": "Shape 17",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 0.5,
+          "y": 5.1,
+          "cx": 9.0,
+          "cy": 0.015,
+          "has_text": true,
+          "text_sample": ""
+        },
+        {
+          "name": "Text 18",
+          "kind": "AUTO_SHAPE (1)",
+          "x": 9.0,
+          "y": 5.15,
+          "cx": 0.6,
+          "cy": 0.35,
+          "has_text": true,
+          "text_sample": "13"
+        }
+      ]
+    }
+  ]
+}

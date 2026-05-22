@@ -1,0 +1,126 @@
+{
+  "title": "AI営業支援ツール導入提案",
+  "author": "中島 敬太郎",
+  "color_theme": { "accent": "#333333", "chip_text": "#FFFFFF" },
+  "fonts": { "primary": "Meiryo" },
+  "slides": [
+    {
+      "index": 1, "template_id": 1, "archetype": "title_cover",
+      "fields": {
+        "title": "AI営業支援ツール導入提案",
+        "subtitle": "営業生産性を 1.6倍にする 90日プラン",
+        "author": "中島 敬太郎"
+      }
+    },
+    {
+      "index": 2, "template_id": 2, "archetype": "summary_3points",
+      "fields": {
+        "title": "サマリー",
+        "lead": "営業1人あたりの商談数を保ったまま受注率を底上げする",
+        "points": [
+          "リード自動振分でロス時間を月20h削減",
+          "提案書下書きをAI生成、初稿到達を3日→0.5日",
+          "受注率を 18% → 26% に引き上げる"
+        ]
+      }
+    },
+    {
+      "index": 3, "template_id": 3, "archetype": "toc_4items",
+      "fields": {
+        "title": "目次",
+        "items": ["1. 現状の課題", "2. 提案ツール概要", "3. 想定効果と KPI", "4. 導入ステップ"]
+      }
+    },
+    {
+      "index": 4, "template_id": 4, "archetype": "section_divider",
+      "fields": { "number": "01", "title": "現状の課題" }
+    },
+    {
+      "index": 5, "template_id": 5, "archetype": "message_body",
+      "fields": {
+        "title": "営業の時間が手作業に溶けている",
+        "lead": "受注以外の作業が労働時間の 6割を占める",
+        "body": "リード振分・初回コンタクト・提案書作成・社内承認 — それぞれは小さいが、合算で1人あたり月100時間。商談時間に充てられない時間が、そのまま機会損失になっている。"
+      }
+    },
+    {
+      "index": 6, "template_id": 6, "archetype": "rule_grid_4",
+      "fields": {
+        "title": "解くべき課題は4つ",
+        "lead": "属人的・繰り返し・低価値な作業から潰す",
+        "rules": [
+          { "label": "リード振分", "desc": "10分/件 × 200件/月 を自動化" },
+          { "label": "初稿生成", "desc": "提案書ドラフトを AI に書かせる" },
+          { "label": "進捗集約", "desc": "週次会議用ダッシュボードを自動更新" },
+          { "label": "提案ナレッジ", "desc": "勝ち案件を要約して全員に共有" }
+        ]
+      }
+    },
+    {
+      "index": 7, "template_id": 7, "archetype": "section_divider",
+      "fields": { "number": "02", "title": "想定効果と KPI" }
+    },
+    {
+      "index": 8, "template_id": 9, "archetype": "kpi_3stats",
+      "fields": {
+        "title": "想定効果 (90日)",
+        "lead": "改善対象は3つの指標に集約",
+        "stats": [
+          { "value": "20h", "label": "月あたり削減", "sub": "1人 / 月" },
+          { "value": "1.6x", "label": "受注率",       "sub": "18% → 26%" },
+          { "value": "3.0x", "label": "提案書作成速度", "sub": "3日 → 0.5日" }
+        ]
+      }
+    },
+    {
+      "index": 9, "template_id": 10, "archetype": "before_after",
+      "fields": {
+        "title": "Before / After",
+        "lead": "営業1人あたりの一週間の使い方",
+        "before": "・初回メール作成に 3h\n・提案書ドラフトに 8h\n・社内承認待ちで 5h",
+        "after":  "・初回メールは AI が下書き\n・提案書は雛形 → 編集のみ\n・承認ワークフロー自動化"
+      }
+    },
+    {
+      "index": 10, "template_id": 8, "archetype": "compare_2col",
+      "fields": {
+        "title": "選択肢の比較",
+        "lead": "既存SaaSと内製開発の対比",
+        "left":  { "header": "既存SaaS導入", "body": "・初期費用 ¥0\n・3ヶ月で立ち上げ\n・連携範囲は標準内に限定" },
+        "right": { "header": "内製拡張",     "body": "・初期費用 ¥6M\n・6ヶ月で立ち上げ\n・既存基幹と直結可能" }
+      }
+    },
+    {
+      "index": 11, "template_id": 11, "archetype": "flow_4steps",
+      "fields": {
+        "title": "導入ステップ",
+        "lead": "90日で本番運用に乗せる",
+        "steps": [
+          { "header": "Day 0–14",  "body": "現状把握\nKPI 合意" },
+          { "header": "Day 15–45", "body": "PoC\n10名で試運用" },
+          { "header": "Day 46–75", "body": "全社展開\n運用整備" },
+          { "header": "Day 76–90", "body": "効果測定\n改善計画" }
+        ]
+      }
+    },
+    {
+      "index": 12, "template_id": 13, "archetype": "quote_centered",
+      "fields": {
+        "headline": "営業の時間を、商談に戻す。",
+        "subtext": "(本提案の到達点)"
+      }
+    },
+    {
+      "index": 13, "template_id": 14, "archetype": "closing_3next",
+      "fields": {
+        "title": "まとめ",
+        "lead": "次の意思決定者ミーティングで以下を確定したい",
+        "items": [
+          "PoC 対象部署の決定 (2部署を想定)",
+          "成功指標 (KPI) の最終合意",
+          "Day 0 のキックオフ日程"
+        ]
+      }
+    }
+  ]
+}
